@@ -1,0 +1,426 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B2C4CF0737DE2DF401517D4F /* AetherMusicApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC6BDD7A61C1A53C06B6D70E /* AetherMusicApp.swift */; };
+		F2DA07A0C67197BB48F2D1C4 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C7A139C0C5B1318904C38CF /* AppViewModel.swift */; };
+		72FAF570013E898818D0370B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89EA454D855C09F275D491ED /* ContentView.swift */; };
+		FCED7DBCB35ADC0D8D6628F7 /* AetherAudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AE13A5BCFAA7833A6BE7A16 /* AetherAudioEngine.swift */; };
+		F9708F2B833509A5CEF7EE22 /* AudioCacheManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 573B4F50EAFE25E7E1DACA21 /* AudioCacheManager.swift */; };
+		8A31BE45621664BFA2B931D7 /* AetherConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FE711914C801A179E7B279E /* AetherConfig.swift */; };
+		5C8830F3D50D7D7F99677AFB /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C555A155C7CBBC687E12922 /* Models.swift */; };
+		3D43E5163D1EE356345CD252 /* Strings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D0E3307EEB291AC7C0D8FAA /* Strings.swift */; };
+		091E98E202B785906CBBB48A /* InnerTubeClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03F9F0BF1796620D15E6E138 /* InnerTubeClient.swift */; };
+		99550900775D8FD520685BA1 /* LocalLibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF8A455689B1A3D6392CED4E /* LocalLibraryStore.swift */; };
+		9D754F526941D466868D62E0 /* MusicRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BB70D3F19C085A2D9A26E3A /* MusicRepository.swift */; };
+		B960D7551D5FB44E6C9CB4FB /* SupabaseClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3F5D5E9764818E0B63D9119 /* SupabaseClient.swift */; };
+		8C0E231AAF6D4FD3AEFC7337 /* ConnectManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED0D62164F3F80F8B1400EF4 /* ConnectManager.swift */; };
+		5850997A58E23AE87944B301 /* JamManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BAAF29EF8B0E3C4EBD2B618 /* JamManager.swift */; };
+		080A4C929520AE98C74CC33C /* AirPlayRoutePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C006D06099E8CA1CC4AC726 /* AirPlayRoutePickerView.swift */; };
+		A21152F3A7B81FF74C50C396 /* ConnectAndJamSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37F731B5438B4817DD39031C /* ConnectAndJamSheet.swift */; };
+		ADEF34A2836923B36D2FAFCB /* EqualizerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = C48439C8130267CDAA5B3A08 /* EqualizerSheet.swift */; };
+		44665CA594356B10C9284EE4 /* FloatingMiniPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCB2670F8E7B5CE4F6330AAA /* FloatingMiniPlayer.swift */; };
+		B092FC90C75FE188F1CC3586 /* NowPlayingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6897D79B8B1C6F1E0A964FB3 /* NowPlayingView.swift */; };
+		235327DD115B680D50779C73 /* VideoCanvasPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C751C729EC29D81ED90388B2 /* VideoCanvasPlayerView.swift */; };
+		8795B7455987BA4487EC0900 /* DetailViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C9BAFF6649B52B519A654AC /* DetailViews.swift */; };
+		91ACD9A6CFAE16E45B541C2F /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 617937C606C431CDB4C3CA2A /* HomeView.swift */; };
+		3E3E0FCC84E1BAA49A7FB287 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 859F3E62AA211A9543BF97B3 /* LibraryView.swift */; };
+		C456E1648604EF7259E4E974 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A25C7E895DAD7DCE76C0B820 /* ProfileView.swift */; };
+		CAEC02740F16A15861AAD8BB /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE3680C1FBF9B42940A5854E /* SearchView.swift */; };
+		5E4AF031F89C239978C3D4B0 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0087AEEF0260271B541290DF /* SettingsView.swift */; };
+		7FEC879F576D2C578F4A5B01 /* ShareCardRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 783CD8671EC5ACA2AE29CAD2 /* ShareCardRenderer.swift */; };
+		EF665BD3D53FF81AFF010262 /* ShareStudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 996A54DC06EF795B517085C8 /* ShareStudioView.swift */; };
+		2E4C5DA1D233E47E6AFEDD11 /* AetherTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B298FFCF283429521CAE6563 /* AetherTheme.swift */; };
+		A63CC882D1A89DA99978BF14 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4307CF531BD2BDFF3879EE8E /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		CC6BDD7A61C1A53C06B6D70E /* AetherMusicApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AetherMusicApp.swift"; sourceTree = "<group>"; };
+		5C7A139C0C5B1318904C38CF /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppViewModel.swift"; sourceTree = "<group>"; };
+		89EA454D855C09F275D491ED /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView.swift"; sourceTree = "<group>"; };
+		8AE13A5BCFAA7833A6BE7A16 /* AetherAudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AetherAudioEngine.swift"; sourceTree = "<group>"; };
+		573B4F50EAFE25E7E1DACA21 /* AudioCacheManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AudioCacheManager.swift"; sourceTree = "<group>"; };
+		2FE711914C801A179E7B279E /* AetherConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AetherConfig.swift"; sourceTree = "<group>"; };
+		8C555A155C7CBBC687E12922 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models.swift"; sourceTree = "<group>"; };
+		8D0E3307EEB291AC7C0D8FAA /* Strings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Strings.swift"; sourceTree = "<group>"; };
+		03F9F0BF1796620D15E6E138 /* InnerTubeClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "InnerTubeClient.swift"; sourceTree = "<group>"; };
+		FF8A455689B1A3D6392CED4E /* LocalLibraryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LocalLibraryStore.swift"; sourceTree = "<group>"; };
+		4BB70D3F19C085A2D9A26E3A /* MusicRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MusicRepository.swift"; sourceTree = "<group>"; };
+		D3F5D5E9764818E0B63D9119 /* SupabaseClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SupabaseClient.swift"; sourceTree = "<group>"; };
+		ED0D62164F3F80F8B1400EF4 /* ConnectManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ConnectManager.swift"; sourceTree = "<group>"; };
+		5BAAF29EF8B0E3C4EBD2B618 /* JamManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "JamManager.swift"; sourceTree = "<group>"; };
+		3C006D06099E8CA1CC4AC726 /* AirPlayRoutePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AirPlayRoutePickerView.swift"; sourceTree = "<group>"; };
+		37F731B5438B4817DD39031C /* ConnectAndJamSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ConnectAndJamSheet.swift"; sourceTree = "<group>"; };
+		C48439C8130267CDAA5B3A08 /* EqualizerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EqualizerSheet.swift"; sourceTree = "<group>"; };
+		DCB2670F8E7B5CE4F6330AAA /* FloatingMiniPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloatingMiniPlayer.swift"; sourceTree = "<group>"; };
+		6897D79B8B1C6F1E0A964FB3 /* NowPlayingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NowPlayingView.swift"; sourceTree = "<group>"; };
+		C751C729EC29D81ED90388B2 /* VideoCanvasPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VideoCanvasPlayerView.swift"; sourceTree = "<group>"; };
+		7C9BAFF6649B52B519A654AC /* DetailViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DetailViews.swift"; sourceTree = "<group>"; };
+		617937C606C431CDB4C3CA2A /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HomeView.swift"; sourceTree = "<group>"; };
+		859F3E62AA211A9543BF97B3 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LibraryView.swift"; sourceTree = "<group>"; };
+		A25C7E895DAD7DCE76C0B820 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProfileView.swift"; sourceTree = "<group>"; };
+		CE3680C1FBF9B42940A5854E /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SearchView.swift"; sourceTree = "<group>"; };
+		0087AEEF0260271B541290DF /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsView.swift"; sourceTree = "<group>"; };
+		783CD8671EC5ACA2AE29CAD2 /* ShareCardRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ShareCardRenderer.swift"; sourceTree = "<group>"; };
+		996A54DC06EF795B517085C8 /* ShareStudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ShareStudioView.swift"; sourceTree = "<group>"; };
+		B298FFCF283429521CAE6563 /* AetherTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AetherTheme.swift"; sourceTree = "<group>"; };
+		4307CF531BD2BDFF3879EE8E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E4FD739E4151BAAD15C41906 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8CB3DA8B7C7C5574AB54C48D /* AetherMusic.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AetherMusic.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7D5941E3441F561E13576873 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6BE49D9157016BF4233A1207 /* AetherMusic */ = {
+			isa = PBXGroup;
+			children = (
+				53D077F51CE557F30EF67249 /* App */,
+				F244E2D0F32B7F9C1407EE6C /* Audio */,
+				D3DEC92A9A5B0E298609DE82 /* Core */,
+				435C261513BE24261301B091 /* Data */,
+				39F72BE394F77A69A3370557 /* Realtime */,
+				10C1ADA82E877F123228B077 /* UI */,
+				4307CF531BD2BDFF3879EE8E /* Assets.xcassets */,
+				E4FD739E4151BAAD15C41906 /* Info.plist */,
+			);
+			path = "AetherMusic";
+			sourceTree = "<group>";
+		};
+		53D077F51CE557F30EF67249 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				CC6BDD7A61C1A53C06B6D70E /* AetherMusicApp.swift */,
+				5C7A139C0C5B1318904C38CF /* AppViewModel.swift */,
+				89EA454D855C09F275D491ED /* ContentView.swift */,
+			);
+			path = "App";
+			sourceTree = "<group>";
+		};
+		F244E2D0F32B7F9C1407EE6C /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				8AE13A5BCFAA7833A6BE7A16 /* AetherAudioEngine.swift */,
+				573B4F50EAFE25E7E1DACA21 /* AudioCacheManager.swift */,
+			);
+			path = "Audio";
+			sourceTree = "<group>";
+		};
+		D3DEC92A9A5B0E298609DE82 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				2FE711914C801A179E7B279E /* AetherConfig.swift */,
+				8C555A155C7CBBC687E12922 /* Models.swift */,
+				8D0E3307EEB291AC7C0D8FAA /* Strings.swift */,
+			);
+			path = "Core";
+			sourceTree = "<group>";
+		};
+		435C261513BE24261301B091 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				03F9F0BF1796620D15E6E138 /* InnerTubeClient.swift */,
+				FF8A455689B1A3D6392CED4E /* LocalLibraryStore.swift */,
+				4BB70D3F19C085A2D9A26E3A /* MusicRepository.swift */,
+				D3F5D5E9764818E0B63D9119 /* SupabaseClient.swift */,
+			);
+			path = "Data";
+			sourceTree = "<group>";
+		};
+		39F72BE394F77A69A3370557 /* Realtime */ = {
+			isa = PBXGroup;
+			children = (
+				ED0D62164F3F80F8B1400EF4 /* ConnectManager.swift */,
+				5BAAF29EF8B0E3C4EBD2B618 /* JamManager.swift */,
+			);
+			path = "Realtime";
+			sourceTree = "<group>";
+		};
+		10C1ADA82E877F123228B077 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				17B6333C8E7239C67780C228 /* Player */,
+				61CD7F77B048049AED6C353D /* Screens */,
+				3B1F17F24170EA3042B7452A /* Share */,
+				A3C7F2DE730F046BA4756DA1 /* Theme */,
+			);
+			path = "UI";
+			sourceTree = "<group>";
+		};
+		17B6333C8E7239C67780C228 /* Player */ = {
+			isa = PBXGroup;
+			children = (
+				3C006D06099E8CA1CC4AC726 /* AirPlayRoutePickerView.swift */,
+				37F731B5438B4817DD39031C /* ConnectAndJamSheet.swift */,
+				C48439C8130267CDAA5B3A08 /* EqualizerSheet.swift */,
+				DCB2670F8E7B5CE4F6330AAA /* FloatingMiniPlayer.swift */,
+				6897D79B8B1C6F1E0A964FB3 /* NowPlayingView.swift */,
+				C751C729EC29D81ED90388B2 /* VideoCanvasPlayerView.swift */,
+			);
+			path = "Player";
+			sourceTree = "<group>";
+		};
+		61CD7F77B048049AED6C353D /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				7C9BAFF6649B52B519A654AC /* DetailViews.swift */,
+				617937C606C431CDB4C3CA2A /* HomeView.swift */,
+				859F3E62AA211A9543BF97B3 /* LibraryView.swift */,
+				A25C7E895DAD7DCE76C0B820 /* ProfileView.swift */,
+				CE3680C1FBF9B42940A5854E /* SearchView.swift */,
+				0087AEEF0260271B541290DF /* SettingsView.swift */,
+			);
+			path = "Screens";
+			sourceTree = "<group>";
+		};
+		3B1F17F24170EA3042B7452A /* Share */ = {
+			isa = PBXGroup;
+			children = (
+				783CD8671EC5ACA2AE29CAD2 /* ShareCardRenderer.swift */,
+				996A54DC06EF795B517085C8 /* ShareStudioView.swift */,
+			);
+			path = "Share";
+			sourceTree = "<group>";
+		};
+		A3C7F2DE730F046BA4756DA1 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				B298FFCF283429521CAE6563 /* AetherTheme.swift */,
+			);
+			path = "Theme";
+			sourceTree = "<group>";
+		};
+		C4E1BA22244072B6948DC015 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8CB3DA8B7C7C5574AB54C48D /* AetherMusic.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C2CCC34B7CD2284BC1F041E5 = {
+			isa = PBXGroup;
+			children = (
+				6BE49D9157016BF4233A1207 /* AetherMusic */,
+				C4E1BA22244072B6948DC015 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DD2EAA9D3B5C7F9B775F7B5E /* AetherMusic */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7F62D48D3D0E7DA20C867D8D /* Build configuration list for PBXNativeTarget "AetherMusic" */;
+			buildPhases = (
+				30860C9C14AB6C75B1219B28 /* Sources */,
+				7D5941E3441F561E13576873 /* Frameworks */,
+				F4E8A4C83BA40CF9467F3547 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AetherMusic;
+			productName = AetherMusic;
+			productReference = 8CB3DA8B7C7C5574AB54C48D /* AetherMusic.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0B029EC5FB41210475029643 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 14106D35A17AD4574F55E1ED /* Build configuration list for PBXProject "AetherMusic" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = tr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				tr,
+				en,
+				Base,
+			);
+			mainGroup = C2CCC34B7CD2284BC1F041E5;
+			productRefGroup = C4E1BA22244072B6948DC015 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DD2EAA9D3B5C7F9B775F7B5E /* AetherMusic */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F4E8A4C83BA40CF9467F3547 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A63CC882D1A89DA99978BF14 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		30860C9C14AB6C75B1219B28 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B2C4CF0737DE2DF401517D4F /* AetherMusicApp.swift in Sources */,
+				F2DA07A0C67197BB48F2D1C4 /* AppViewModel.swift in Sources */,
+				72FAF570013E898818D0370B /* ContentView.swift in Sources */,
+				FCED7DBCB35ADC0D8D6628F7 /* AetherAudioEngine.swift in Sources */,
+				F9708F2B833509A5CEF7EE22 /* AudioCacheManager.swift in Sources */,
+				8A31BE45621664BFA2B931D7 /* AetherConfig.swift in Sources */,
+				5C8830F3D50D7D7F99677AFB /* Models.swift in Sources */,
+				3D43E5163D1EE356345CD252 /* Strings.swift in Sources */,
+				091E98E202B785906CBBB48A /* InnerTubeClient.swift in Sources */,
+				99550900775D8FD520685BA1 /* LocalLibraryStore.swift in Sources */,
+				9D754F526941D466868D62E0 /* MusicRepository.swift in Sources */,
+				B960D7551D5FB44E6C9CB4FB /* SupabaseClient.swift in Sources */,
+				8C0E231AAF6D4FD3AEFC7337 /* ConnectManager.swift in Sources */,
+				5850997A58E23AE87944B301 /* JamManager.swift in Sources */,
+				080A4C929520AE98C74CC33C /* AirPlayRoutePickerView.swift in Sources */,
+				A21152F3A7B81FF74C50C396 /* ConnectAndJamSheet.swift in Sources */,
+				ADEF34A2836923B36D2FAFCB /* EqualizerSheet.swift in Sources */,
+				44665CA594356B10C9284EE4 /* FloatingMiniPlayer.swift in Sources */,
+				B092FC90C75FE188F1CC3586 /* NowPlayingView.swift in Sources */,
+				235327DD115B680D50779C73 /* VideoCanvasPlayerView.swift in Sources */,
+				8795B7455987BA4487EC0900 /* DetailViews.swift in Sources */,
+				91ACD9A6CFAE16E45B541C2F /* HomeView.swift in Sources */,
+				3E3E0FCC84E1BAA49A7FB287 /* LibraryView.swift in Sources */,
+				C456E1648604EF7259E4E974 /* ProfileView.swift in Sources */,
+				CAEC02740F16A15861AAD8BB /* SearchView.swift in Sources */,
+				5E4AF031F89C239978C3D4B0 /* SettingsView.swift in Sources */,
+				7FEC879F576D2C578F4A5B01 /* ShareCardRenderer.swift in Sources */,
+				EF665BD3D53FF81AFF010262 /* ShareStudioView.swift in Sources */,
+				2E4C5DA1D233E47E6AFEDD11 /* AetherTheme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F5E7AF555BF2CF4951F094E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		76BCA9EB975B76ACF518E7F1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.9;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E2958BD7F9B333DE91059EBB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AetherMusic/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aether.music.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		690D6A5CC5D2BEC9F27E12BE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AetherMusic/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aether.music.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		14106D35A17AD4574F55E1ED /* Build configuration list for PBXProject "AetherMusic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5E7AF555BF2CF4951F094E8 /* Debug */,
+				76BCA9EB975B76ACF518E7F1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7F62D48D3D0E7DA20C867D8D /* Build configuration list for PBXNativeTarget "AetherMusic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E2958BD7F9B333DE91059EBB /* Debug */,
+				690D6A5CC5D2BEC9F27E12BE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0B029EC5FB41210475029643 /* Project object */;
+}

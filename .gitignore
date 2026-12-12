@@ -1,0 +1,116 @@
+# ==============================================================================
+# Aether Music — Cross-Platform .gitignore (Rust + Android + iOS)
+# ==============================================================================
+
+# --- Environment & Secrets ----------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.cer
+*.mobileprovision
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+GoogleService-Info.plist
+
+# --- Rust / Cargo (PC Desktop) ------------------------------------------------
+/target/
+target/
+**/*.rs.bk
+*.pdb
+*.exe
+*.dll
+*.so
+*.dylib
+src-tauri/target/
+src-tauri/gen/
+
+# --- Android / Gradle ---------------------------------------------------------
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.cxx/
+android/captures/
+android/.navigation/
+android/app/release/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.hprof
+
+# --- iOS / Xcode --------------------------------------------------------------
+ios/build/
+ios/dist/
+ios/DerivedData/
+ios/**/*.xcarchive/
+ios/**/*.xcuserdata/
+ios/**/*.xcworkspace/xcuserdata/
+ios/**/*.xcodeproj/xcuserdata/
+ios/**/*.xcodeproj/project.xcworkspace/xcuserdata/
+ios/Pods/
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+*.xcuserstate
+DerivedData/
+xcuserdata/
+
+# --- Databases, Media Caches & Logs -------------------------------------------
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+aether_cache/
+cache/
+
+# --- Node / Web / Python (Legacy & Tooling) -----------------------------------
+node_modules/
+dist/
+dist-ssr/
+*.local
+.venv/
+venv/
+__pycache__/
+*.pyc
+backend/build/
+backend/dist/
+backend/.venv/
+backend/*.spec
+
+# --- IDEs & Editors -----------------------------------------------------------
+.idea/
+.vscode/
+!.vscode/extensions.json
+*.iml
+*.ipr
+*.iws
+*.sublime-workspace
+*.sublime-project
+
+# --- OS Generated Files -------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
